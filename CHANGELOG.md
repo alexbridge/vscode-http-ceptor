@@ -1,5 +1,11 @@
 # Changelog
 
+## [Unreleased]
+
+### Fixed
+
+- Webview: `ReferenceError: React is not defined` on load; JSX compiles with the automatic runtime.
+
 ## [1.2.0]
 
 ### Added

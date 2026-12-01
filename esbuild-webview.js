@@ -13,6 +13,8 @@ const config = {
   sourcemap: !production,
   sourcesContent: false,
   platform: 'browser',
+  // Automatic runtime: JSX compiles to react/jsx-runtime imports, not a global `React.createElement`.
+  jsx: 'automatic',
   outfile: 'dist/webview.js',
   logLevel: 'info',
   define: {
